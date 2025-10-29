@@ -1,0 +1,76 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 129.99,
+      "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
+      "description": "Premium noise-cancelling wireless headphones",
+      "brand": "AudioTech"
+    },
+    {
+      "id": "2",
+      "name": "Classic White Sneakers",
+      "category": "Footwear",
+      "price": 89.99,
+      "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
+      "description": "Comfortable everyday white sneakers",
+      "brand": "UrbanSteps"
+    },
+    {
+      "id": "3",
+      "name": "Leather Crossbody Bag",
+      "category": "Bags",
+      "price": 149.99,
+      "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+      "description": "Genuine leather crossbody bag with multiple compartments",
+      "brand": "LeatherCraft"
+    },
+    {
+      "id": "4",
+      "name": "Smart Fitness Watch",
+      "category": "Watches",
+      "price": 199.99,
+      "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop",
+      "description": "Advanced fitness tracking smartwatch",
+      "brand": "FitTech"
+    },
+    {
+      "id": "5",
+      "name": "Modern Desk Lamp",
+      "category": "Home Decor",
+      "price": 59.99,
+      "image_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop",
+      "description": "Adjustable LED desk lamp with touch controls",
+      "brand": "HomeGlow"
+    },
+    {
+      "id": "6",
+      "name": "Denim Jacket",
+      "category": "Fashion",
+      "price": 79.99,
+      "image_url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop",
+      "description": "Classic blue denim jacket",
+      "brand": "DenimCo"
+    },
+    {
+      "id": "7",
+      "name": "Wireless Earbuds",
+      "category": "Electronics",
+      "price": 79.99,
+      "image_url": "https://images.unsplash.com/photo-1590658165737-15a047b8b5e0?w=500&h=500&fit=crop",
+      "description": "True wireless earbuds with charging case",
+      "brand": "SoundBuds"
+    },
+    {
+      "id": "8",
+      "name": "Running Shoes",
+      "category": "Footwear",
+      "price": 119.99,
+      "image_url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500&h=500&fit=crop",
+      "description": "Lightweight running shoes for athletes",
+      "brand": "RunFast"
+    }
+  ]
+}
